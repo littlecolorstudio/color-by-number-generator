@@ -20,7 +20,7 @@ You get a page a person can color with a printed key, without any manual tracing
 
 ## Install
 
-Python 3.9+ and four libraries:
+Python 3.10+ and four libraries:
 
 ```bash
 git clone https://github.com/littlecolorstudio/color-by-number-generator.git

@@ -128,8 +128,8 @@ def draw(style, colors, seed=7, size=1800):
 
     elif style == "medallion":
         for ring_i, (rf, rw) in enumerate([
-                (random.uniform(0.94, 0.98), 0.05), (random.uniform(0.74, 0.82), 0.06),
-                (random.uniform(0.54, 0.62), 0.05), (random.uniform(0.32, 0.40), 0.06)]):
+                (random.uniform(0.92, 0.96), 0.07), (random.uniform(0.72, 0.78), 0.08),
+                (random.uniform(0.50, 0.56), 0.07), (random.uniform(0.30, 0.36), 0.08)]):
             r0, r1 = R * (rf - rw), R * (rf + rw)
             d.ellipse([C - r1, C - r1, C + r1, C + r1], fill=pick(ring_i))
             d.ellipse([C - r0, C - r0, C + r0, C + r0], fill=(255, 255, 255))

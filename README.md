@@ -23,7 +23,7 @@ You get a page a person can color with a printed key, without any manual tracing
 Python 3.9+ and four libraries:
 
 ```bash
-git clone https://github.com/<owner>/color-by-number-generator.git
+git clone https://github.com/littlecolorstudio/color-by-number-generator.git
 cd color-by-number-generator
 pip install -r requirements.txt
 ```

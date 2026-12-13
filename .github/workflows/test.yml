@@ -1,0 +1,26 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Smoke test
+        run: python tests/test_smoke.py
+      - name: Quick start command from the README
+        run: |
+          python -m cbn style petals --palette "#cdb4db,#f2b8c6,#f7e2a3" --title "CI Petals" -o out
+          test -s out/ci-petals/ci-petals.pdf

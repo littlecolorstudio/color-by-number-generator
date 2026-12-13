@@ -1,0 +1,46 @@
+{
+  "slug": "sunrise-burst",
+  "title": "Sunrise Burst",
+  "palette": [
+    {
+      "n": 1,
+      "name": "Terracotta",
+      "hex": "#D95F4B"
+    },
+    {
+      "n": 2,
+      "name": "Cream",
+      "hex": "#F2E3C6"
+    },
+    {
+      "n": 3,
+      "name": "Golden Yellow",
+      "hex": "#F6C453"
+    },
+    {
+      "n": 4,
+      "name": "Baby Blue",
+      "hex": "#A8C8E8"
+    },
+    {
+      "n": 5,
+      "name": "Sage",
+      "hex": "#7FB3A3"
+    },
+    {
+      "n": 6,
+      "name": "Coral",
+      "hex": "#E8875B"
+    },
+    {
+      "n": 7,
+      "name": "White",
+      "hex": "#FFFFFF"
+    }
+  ],
+  "numbers": 40,
+  "specks": 0,
+  "overlap_fixes": 0,
+  "overlap_warns": 1,
+  "page_size": "a4"
+}

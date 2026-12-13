@@ -1,0 +1,3 @@
+DejaVu fonts are derived from Bitstream Vera Fonts (Bitstream Vera license) and
+are released under a free license that permits redistribution and commercial use.
+See https://dejavu-fonts.github.io/License.html

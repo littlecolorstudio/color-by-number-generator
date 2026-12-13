@@ -1,0 +1,56 @@
+{
+  "slug": "sunny-house",
+  "title": "Sunny House",
+  "palette": [
+    {
+      "n": 1,
+      "name": "Mint",
+      "hex": "#A7D7C8"
+    },
+    {
+      "n": 2,
+      "name": "Leaf Green",
+      "hex": "#68A357"
+    },
+    {
+      "n": 3,
+      "name": "Cream",
+      "hex": "#F6E9D1"
+    },
+    {
+      "n": 4,
+      "name": "Golden Yellow",
+      "hex": "#F2C14E"
+    },
+    {
+      "n": 5,
+      "name": "Terracotta",
+      "hex": "#D06D4A"
+    },
+    {
+      "n": 6,
+      "name": "Chocolate",
+      "hex": "#6B4232"
+    },
+    {
+      "n": 7,
+      "name": "Sage",
+      "hex": "#9DBA8F"
+    },
+    {
+      "n": 8,
+      "name": "Sky Blue",
+      "hex": "#7FBCD9"
+    },
+    {
+      "n": 9,
+      "name": "Baby Blue",
+      "hex": "#A7D3F0"
+    }
+  ],
+  "numbers": 12,
+  "specks": 0,
+  "overlap_fixes": 0,
+  "overlap_warns": 0,
+  "page_size": "a4"
+}

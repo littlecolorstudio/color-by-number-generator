@@ -1,0 +1,41 @@
+{
+  "slug": "petal-crown",
+  "title": "Petal Crown",
+  "palette": [
+    {
+      "n": 1,
+      "name": "Lavender",
+      "hex": "#CDB4DA"
+    },
+    {
+      "n": 2,
+      "name": "Sage",
+      "hex": "#A7C957"
+    },
+    {
+      "n": 3,
+      "name": "Sand",
+      "hex": "#F7E2A3"
+    },
+    {
+      "n": 4,
+      "name": "Pink",
+      "hex": "#F2B8C6"
+    },
+    {
+      "n": 5,
+      "name": "Sky Blue",
+      "hex": "#8ECAE6"
+    },
+    {
+      "n": 6,
+      "name": "Peach",
+      "hex": "#FFB4A2"
+    }
+  ],
+  "numbers": 39,
+  "specks": 0,
+  "overlap_fixes": 0,
+  "overlap_warns": 0,
+  "page_size": "a4"
+}
